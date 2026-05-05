@@ -57,9 +57,9 @@ fun UserCard(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween,
         ) {
-            userImage(userData.urlToImage)
+            UserImage(userData.urlToImage)
             Spacer(modifier = Modifier.size(10.dp))
-            userCardTextBlock(
+            UserCardTextBlock(
                 name = userData.name,
                 position = userData.position,
                 department = userData.department,
@@ -69,7 +69,7 @@ fun UserCard(
 }
 
 @Composable
-private fun userImage(
+private fun UserImage(
     urlToUserImage: String?,
     modifier: Modifier = Modifier
         .size(75.dp)
@@ -90,7 +90,7 @@ private fun userImage(
 }
 
 @Composable
-private fun userCardTextBlock(
+private fun UserCardTextBlock(
     name: String,
     position: String,
     department: String,
@@ -105,7 +105,7 @@ private fun userCardTextBlock(
             text = name,
             style = MaterialTheme.typography.bodyLarge,
             fontWeight = FontWeight.Bold,
-            color = MaterialTheme.colorScheme.onPrimary,
+            color = MaterialTheme.colorScheme.onSecondary,
         )
         Spacer(modifier = Modifier.size(10.dp))
         Text(
